@@ -99,6 +99,7 @@ int main(){
 
     sem_destroy(&sem_recurso);
     sem_destroy(&mutex);
+    sem_destroy(&catraca);
 
     return 0;
 }
